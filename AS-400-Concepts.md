@@ -281,3 +281,5 @@ Press F10 again will show you some more additional parameters.
 # Related commands:
 * Create Source Physical file `CRTSRCPF FILE(DEMOLIB/QRPGLESRC) RCDLEN(112) TEXT('SOURCE PHYSICAL FILE')`
 * Display File Description (`DSPFD`)
+
+![image](https://user-images.githubusercontent.com/112269988/187091209-ffbc1e8f-2cae-403f-93ee-a6686f88d44c.png)

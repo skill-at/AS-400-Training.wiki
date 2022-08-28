@@ -218,3 +218,66 @@ CL command DSPLIBL is used to display the library list.
 
 # RMVLIBLE (Remove Library List Entry)
 ![image](https://lh3.googleusercontent.com/-y6zQ25QLQAw/YZSLrJEicII/AAAAAAAAAic/bQJ_1IOLIosuKNy2yP2eUY4fwk9gVFXigCNcBGAsYHQ/w640-h146/image.png)
+
+# Source physical file
+> It basically contains the different types of source members which contain the source code either in RPG, CL, COBOL, DDS, SQL, etc. Those source members are not an object until and unless they are not compiled.
+
+# Create command
+> CL command CRTSRCPF is used for creating a source physical file inside the library.
+
+![image](https://lh3.googleusercontent.com/-2JOWSUUMguo/YY-0E6Rp-tI/AAAAAAAAAdY/YJgFfgyfZPcmoSpN_NF4Qcky9imDkxmrQCNcBGAsYHQ/image.png)
+
+# FILE
+> provide source physical file name in this parameter, some standard source file names are QRPGSRC(RPG source), QRPGLESRC(RPG ILE source), QDDSSRC (DDS source), QDDLSRC (SQL source), QCLSRC (CL source), QCMDSRC (Command source), etc, and the library where you want to create it.
+
+# RCDLEN 
+> provide the record length of the source physical file i.e. the number of bytes in the length of records stored in the source physical file. The record format of the source physical file contains three fields. 
+
+* Source sequence number 
+* Date
+* Source statement
+> The default record length is 92 bytes. The source sequence number contains 6 bytes, Date 6 contains bytes and the source statement contains 80 bytes.
+
+> The interesting thing here is 6 bytes for the source sequence number and 6 bytes for the date are fixed formats means 12 bytes are fixed and the rest would be for the source statement and for your information the record length can be up to 32766 bytes. So the record length valid values range from 13 to 32766 bytes. Sizes for some of the standard source physical files are as follows.
+
+![image](https://user-images.githubusercontent.com/112269988/187091014-9825e5f6-805b-4278-9209-90541246140d.png)
+
+### Standard Record Lengths of SRCPF 
+* QRPGSRC, QDDSSRC, QDDLSRC, QCLSRC, QCMDSRC, etc - record length of 92
+* QRGLESRC - a record length of 112 (92 default + 20 bytes of comment)
+
+# Additional parameters
+> Once you took F10 on the CRTSRCPF command prompted through F4 will show additional parameters as follows where you see MAXMBRS parameter where you specify a maximum number of members that can be added to the source physical file.
+
+![image](https://lh3.googleusercontent.com/-peeQ9JX7494/YZq5F1s5ShI/AAAAAAAAAso/Y5IgNg2CZmcfLLYQwcgswCm2_ddHHOibgCNcBGAsYHQ/w640-h456/image.png)
+
+Press F10 again will show you some more additional parameters.
+
+* Example: Create a source physical file
+## CRTSRCPF FILE(EASYCLASS1/TESTSRCPF)
+![image](https://lh3.googleusercontent.com/-ASQIOa8nO1M/YY_ubtBnSeI/AAAAAAAAAeQ/mS0CcDQ_7OUkJgSc3KMBk6QCSNTmgBMFgCNcBGAsYHQ/w640-h94/image.png)
+
+# WRKMBRPDM
+> WRKMBRPDM command is used on the command line of AS400 to browse all the source members of a source physical file. 
+> Took F6 on WRKMBRPDM to add any new source member of any type to the source physical file.
+
+![image](https://lh3.googleusercontent.com/-KmJsf8ZwAv0/YZAhyTdHz-I/AAAAAAAAAfQ/SnEkKvS6HHEcpMVDVSla7IFxLnYHQMmlwCNcBGAsYHQ/w640-h340/image.png)
+
+# Using the Source Entry Utility (SEU)
+* We can use SEU to start editing the source member and we use the CL command STRSEU from the command line to start SEU. 
+* This will create or open the source member TEST of type RPGLE in the source physical file provided in Edit mode.
+
+![image](https://lh3.googleusercontent.com/-aAsjGM-YYgU/YZAi3et2LGI/AAAAAAAAAfY/6okP6jQyJJwlwK_2SJKU_ltSxTEmZjreACNcBGAsYHQ/w640-h200/image.png)
+
+# Source physical file - Points to remember
+* Source physical file is a file which contains the sources of different types of objects.
+* There can be up to 32767 members. 
+* Source physical file is an object. But the source member is not an object. When we compile the member, the object is created for that source.
+* System default length of Source physical file 92
+* Recommended length of Source physical file 112
+
+**Note: If we are copying the source code from one source file of length 112, we must assure that the target source file must be of length 112, else the source code will be truncated.
+
+# Related commands:
+* Create Source Physical file `CRTSRCPF FILE(DEMOLIB/QRPGLESRC) RCDLEN(112) TEXT('SOURCE PHYSICAL FILE')`
+* Display File Description (`DSPFD`)

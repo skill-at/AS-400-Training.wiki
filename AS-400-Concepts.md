@@ -19,7 +19,7 @@
   	* Operating System Software 
   	* System Licensed Internal Code (SLIC) 
 	
-USER -- Application S/W -- OS S/W -- SLIC --- Hardware
+### USER -- Application S/W -- OS S/W -- SLIC --- Hardware
 
 ### Application Software – 
 * This is the top layer of software that performs user tasks and acts as the primary interface between the user and the AS/400. 
@@ -95,6 +95,8 @@ USER -- Application S/W -- OS S/W -- SLIC --- Hardware
 
 * The logical partition on AS/400 is called as Auxiliary Storage Pool (ASP). The ASP is like C drive D drive etc on Personal Computers except that the ASPs on AS/400 are numbered. 
 * Within ASP are what are called as Libraries. 
+
+![image](https://user-images.githubusercontent.com/112269988/187090325-ed608585-7873-4225-abd2-83cc43154e58.png)
 
 #  AS/400 Library
 ***

@@ -276,7 +276,7 @@ Press F10 again will show you some more additional parameters.
 * System default length of Source physical file 92
 * Recommended length of Source physical file 112
 
-**Note: If we are copying the source code from one source file of length 112, we must assure that the target source file must be of length 112, else the source code will be truncated.
+### Note: If we are copying the source code from one source file of length 112, we must assure that the target source file must be of length 112, else the source code will be truncated.
 
 # Related commands:
 * Create Source Physical file `CRTSRCPF FILE(DEMOLIB/QRPGLESRC) RCDLEN(112) TEXT('SOURCE PHYSICAL FILE')`

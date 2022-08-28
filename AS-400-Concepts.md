@@ -42,6 +42,8 @@
 
 * The machine comes with an in-built operating system – OS/400 an Every AS/400 has DB2/400 as pre-installed.
 
+![image](https://user-images.githubusercontent.com/112269988/187091618-afa1f6cb-cb94-48bf-92d0-c50324aeb7bb.png)
+
 # Industry uses 
 ***
 * Manufacturing 

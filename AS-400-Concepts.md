@@ -129,6 +129,15 @@ USER -- Application S/W -- OS S/W -- SLIC --- Hardware
 
 ![image](https://lh3.googleusercontent.com/-2ICprDghWyQ/YY7WPVNvXeI/AAAAAAAAAaM/6nixfFK-TCsYgmRM0WCihoP9ulUCrctbwCNcBGAsYHQ/w640-h142/image.png)
     
+  *PROD
+> During library creation using CRTLIB command the default value for the Library type is *PROD i.e. production library. If we create a library of type *PROD then it specifies that whether or not database files in a production library can be opened for updating records, or for adding new records, while the job is in DEBUG mode.
+
+> If we specify *NO in the update production files (UPDPROD) parameter on the Start Debug (STRDBG) command then Database files in production libraries cannot be updated while the job is in debug mode. Database files can be opened for reading purposes only.
+
+![image](https://lh3.googleusercontent.com/-ov0VMuyg0Y4/YY7ajuSphhI/AAAAAAAAAaU/qbLadXslZo8_5NDAD6ncouEXFmdMZVJlwCNcBGAsYHQ/image.png)
+
+  *TEST
+> All the objects present inside the Test libraries can be updated during testing even if UPDPROD is specified as *NO on the Start Debug (STRDBG) command.
 
 # Library commands in AS400
 ***
@@ -140,3 +149,70 @@ USER -- Application S/W -- OS S/W -- SLIC --- Hardware
 * Work With Libraries Using PDM (`WRKLIBPDM)`
 
 ### Note : For one job max of 25 libraries can be defined.
+
+# Library List
+> To find an object we need to provide its path, so here we must qualify an object with the library name for its searching, 
+> for example, LIB1/FILE1 which means we are pointing to an object named FILE1 in library LIB1.
+
+> What about when we do not qualify the objects with their library name or we do not provide the path where to find that object then how the system decides where to look for that object the answer is an object called a library list (*LIBL) in AS400 which is similar to PATH in Unix and MS-DOS. 
+
+> This library list specifies which libraries will get searched and in what order for an object.
+
+# Display Library List (DSPLIBL)
+CL command DSPLIBL is used to display the library list.
+
+![image](https://lh3.googleusercontent.com/-pB1UBtb1obs/YZq6OwvQSdI/AAAAAAAAAs0/v4f3ahKF3WYlahAhgAl9T3qeuGcVG3nbACNcBGAsYHQ/w640-h480/image.png)
+
+> What you see above from the DSPLIBL screenshot shows you the type of libraries such as SYS(System library), CUR (Current library), and USR(User library) as part of the library list. 
+
+### Note : For your information, we can have a maximum of up to 15 system libraries and 250 user libraries in the library list.
+
+### A Job/session library list consists of four sections namely, SYS, PROD, CUR, and USR.
+
+# System portion
+> The system libraries are always present at the top of the library list such as QSYS, QSYS2, QHLPSYS, QUSRSYS as shown in the above DSPLIBL screenshot. There can max 15 System libraries present on the library list.
+
+### Please note that the default system libraries portion on the library list is specified in the system value QSYSLIBL.
+
+> To see the content of the system value QSYSLIBL use the following command on the command line.
+
+* DSPSYSVAL/QSYSLIBL
+* System part of the library list
+
+![image](https://lh3.googleusercontent.com/-a4QfSsIm5f4/YY9q0EYix6I/AAAAAAAAAbw/mz1kZ_t51_gZ_m6_wGqZwS_xwuxfTziEwCNcBGAsYHQ/w640-h350/image.png)
+
+# Product portion
+
+> When any CL command got executed then the product library for that CL command gets added to the library list and removed once that command ends.
+
+# Current Library
+> This is a special library that is associated with the User profile so once users log in this library is added to the library list automatically and there can be only one current library at a time on the library list. In our case, the current library is EASYCLASS1 if you refer above DSPLIBL screenshot.
+
+### You can change the current library at any time using the CL command CHGCURLIB on the command line.
+
+![image](https://lh3.googleusercontent.com/-xntk_49ep6Q/YY9le4TRE3I/AAAAAAAAAbQ/Z9YckrXIDR40HH-A19ATOZPRsCacRXLSACNcBGAsYHQ/w640-h164/image.png)
+
+# User portion
+> This comes at the last of the library list that contains all the user-specified application libraries. 
+> Some user libraries are QTEMP, QGPL, etc. 
+> Users can add the library to the library list, edit the library list, change the library list and remove the library from the library list as follows.
+
+* The user portion of the library for any Job can be stored in JOBD (Job Description) so that when a Job starts it will use the library list specified on the JOBD. 
+* But Job descriptions can have a value of *SYSVAL which means that library list information must be looked into the system value QUSRLIBL.
+
+### DSPSYSVAL QUSRLIBL
+![image](https://lh3.googleusercontent.com/-eMnOoJ5sc9U/YY9vJzS3D9I/AAAAAAAAAcQ/iQKgaL4hq-Iv0MnP_u8tfRCGHE3urbyhQCNcBGAsYHQ/w640-h298/image.png)
+
+# ADDLIBLE (Add library list entry) 
+* Add a user library to the library list at some position on the library list such as *FIRST, *LAST, etc
+
+![image](https://lh3.googleusercontent.com/-tD9WSaYV3HA/YY9wtomKOZI/AAAAAAAAAcg/l0e1IBUGudQhLLxBTECnYOOccQO9toUqwCNcBGAsYHQ/w640-h210/image.png)
+
+# EDTLIBL (Edit Library List)
+![image](https://lh3.googleusercontent.com/-e7-KQA7mp_U/YY9yVVob5nI/AAAAAAAAAc4/GJi4tTyoIuYHeXUa_jVQUW901UoJGS9RQCNcBGAsYHQ/w640-h366/image.png)
+
+# CHGLIBL (Change Library List)
+![image](https://lh3.googleusercontent.com/-hJGxW1yzUjw/YY9y8DZozEI/AAAAAAAAAdA/5uNz3vGu3cIZkD9E922GwjzLZAVurI_agCNcBGAsYHQ/w640-h202/image.png)
+
+# RMVLIBLE (Remove Library List Entry)
+![image](https://lh3.googleusercontent.com/-y6zQ25QLQAw/YZSLrJEicII/AAAAAAAAAic/bQJ_1IOLIosuKNy2yP2eUY4fwk9gVFXigCNcBGAsYHQ/w640-h146/image.png)

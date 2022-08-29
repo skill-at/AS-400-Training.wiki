@@ -285,3 +285,6 @@ Press F10 again will show you some more additional parameters.
 * Display File Description (`DSPFD`)
 
 ![image](https://user-images.githubusercontent.com/112269988/187091209-ffbc1e8f-2cae-403f-93ee-a6686f88d44c.png)
+
+### The hierarchy of the common OS/400 entities is displayed in the following diagram
+![image](https://user-images.githubusercontent.com/112269988/187193248-3c3ee880-7791-4856-8199-ced37ac9e757.png)

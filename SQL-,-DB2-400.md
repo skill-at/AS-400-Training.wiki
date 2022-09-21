@@ -12,3 +12,15 @@
 
 ![image](https://user-images.githubusercontent.com/112269988/191490389-3da68dc2-c5fc-4345-b620-0603a4b2a0fd.png)
 
+# Attributes of DDL table
+
+![image](https://user-images.githubusercontent.com/112269988/191491641-71d2f480-35cf-441c-a5ae-e5d7e0bc157f.png)
+![image](https://user-images.githubusercontent.com/112269988/191491694-dffb87c4-2c81-4221-8e9b-e826be833c9d.png)
+
+![image](https://user-images.githubusercontent.com/112269988/191491774-9433b85f-e199-4b8c-bf04-8d5d2f0b2351.png)
+
+![image](https://user-images.githubusercontent.com/112269988/191491840-dc798cf4-002d-4921-ba74-62a422db7fb8.png)
+
+![image](https://user-images.githubusercontent.com/112269988/191491897-70326dd9-3717-4705-842b-e373781922bb.png)
+
+![image](https://user-images.githubusercontent.com/112269988/191491957-5f60c351-900c-4489-b409-38160f3b57f5.png)

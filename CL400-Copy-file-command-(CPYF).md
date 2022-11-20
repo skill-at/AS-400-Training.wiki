@@ -1,4 +1,4 @@
-e Copy File (CPYF) command copies all or part of a file from the database or from an external device to the database or to an external device. It can:
+**Copy File (CPYF)** command copies all or part of a file from the database or from an external device to the database or to an external device. It can:
 
 Copy data and source files between database files. Records can be copied from physical or logical files. However, records can be copied only to physical files, not to logical files.
 Copy data and source files from external devices, such as diskette and tape, to the database.

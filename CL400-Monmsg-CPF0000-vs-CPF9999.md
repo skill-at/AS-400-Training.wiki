@@ -28,6 +28,5 @@ Hence, all the unhandled messages are converted to CPF9999, which actually is be
  
 **Example**
 
-Suppose there is any program which needs parameter value (file name) to be passed, but actually we are not passing the value in this case. In the program when we try to delete the file then what we get  an error CPD0071.
-
+Suppose there is any program which needs parameter value (file name) to be passed and it deletes file based on parameter received , but somehow we are not passing the value in this case ,we get  an error CPD0071.
 Hence, here this unhandled exception is converted to CPF9999 and then it is handled via CPF0000(GENERIC MSG HANDLER).

@@ -9,7 +9,7 @@ Copy data and source files from inline data files to the database or to external
 
 ### **Important parameters and examples : -**
 
-Below parameter is needed when Destination file/To file exists:- 
+# ### ## Below parameter is needed when Destination file/To file exists:- 
 
 MBROPT(*REPLACE)  : Replace data in To-file(Destination file) from From-file (Source file) 
      
@@ -53,7 +53,7 @@ This can be specified when
     to a source file.  It is valid only when the from-file
     and to-file are different types (source and data).   
 
-Examples .
+# Examples .
 
 CPYF FROMFILE(DEPTPF) TOFILE(*CURLIB/DEPTBK) CRTFILE(*YES) 
 Deptbk doesn't exist ,it will create DEPTBK file with data.
@@ -72,18 +72,38 @@ Note : Query to check record numbers in SQL.
 SELECT rrn(EMPLOYEEPF), EMPNO, NAME FROM EMPLOYEEPF
 SELECT rrn(A), A.*         FROM EMPLOYEEPF A    
 
-CPYF example based on record number.
+# CPYF example based on record number.
 
 CPYF FROMFILE(PRAKASH522/EMPLOYEBK) TOFILE(PRAKASH522/EMPLOYEEPF) MBROPT(*
 ADD) FROMRCD(2) TORCD(3) FMTOPT(*MAP *DROP)             
 
-7.CPYF based on character test:-
+# CPYF based on character test:-
 
 Records in EMPPF file
 ![image](https://user-images.githubusercontent.com/112269988/203144138-f9754c9b-dfab-4bce-a9d6-4f13cb713673.png)
 
-Copy records where EMPCITY first character is 'H'
-CPYF FROMFILE(*LIBL/EMPPF) TOFILE(*LIBL/EMPPFBK) FROMMBR(*FIRST) TOMBR(*FIRST) MBROPT(*REPLACE) CRTFILE(*NO) FROMRCD(*START) INCCHAR(EMPCITY 1 *EQ 'H')                                                                     
+
+Copy records where EMPCITY starts with 'H' (First character is 'H') # INCCHAR parameter
+
+
+CPYF FROMFILE(*LIBL/EMPPF) TOFILE(*LIBL/EMPPFBK) FROMMBR(*FIRST) TOMBR(*FIRST) MBROPT(*REPLACE) CRTFILE(*NO) FROMRCD(*START) INCCHAR(EMPCITY 1 *EQ 'H')
+
+# Field test (INCREL) parameter using relational operator :
+CPYF FROMFILE(*LIBL/EMPPF) TOFILE(*LIBL/EMPPFBK) FROMMBR(*FIRST) TOMBR(*FIRST) MBROPT(*REPLACE) CRTFILE(*NO) FROMRCD(*START) INCREL((*IF EMPCITY * EQ 'HYD') (*AND DEPTNO *EQ 1))   
+
+Copy based on Key
+
+ CPYF FROMFILE(EMPPF) TOFILE(EMPPFBK) MBROPT(*REPLACE) FROMKEY(1 (X'00000000100F')) TOKEY(1 (X'00000000103F'))    
+
+For composite key  use *BLDKEY for number of key fields value. It can also be specified with files having one key , no hexadecimal value is needed for numeric parameter as this attribute converts values.
+
+ CPYF FROMFILE(EMPPF) TOFILE(EMPPFBK) MBROPT(*REPLACE) FROMKEY(*BLDKEY (100)) TOKEY(*BLDKEY (101))                                                                                                                                           
+
+
+ 
+
+ 
+                                                                   
            
 
 

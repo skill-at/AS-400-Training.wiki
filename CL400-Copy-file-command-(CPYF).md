@@ -9,7 +9,7 @@ Copy data and source files from inline data files to the database or to external
 
  **Important parameters and examples : -**
 
-# ### ## Below parameter is needed when Destination file/To file exists:- 
+Below parameter is needed when Destination file/To file exists:- 
 
 MBROPT(*REPLACE)  : Replace data in To-file(Destination file) from From-file (Source file) 
      

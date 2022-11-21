@@ -7,7 +7,7 @@ Copy data and source files from the database to external devices.
 Copy data and source files from external devices to other external devices.
 Copy data and source files from inline data files to the database or to external devices.
 
-### **Important parameters and examples : -**
+ **Important parameters and examples : -**
 
 # ### ## Below parameter is needed when Destination file/To file exists:- 
 
@@ -91,7 +91,7 @@ CPYF FROMFILE(*LIBL/EMPPF) TOFILE(*LIBL/EMPPFBK) FROMMBR(*FIRST) TOMBR(*FIRST) M
 # Field test (INCREL) parameter using relational operator :
 CPYF FROMFILE(*LIBL/EMPPF) TOFILE(*LIBL/EMPPFBK) FROMMBR(*FIRST) TOMBR(*FIRST) MBROPT(*REPLACE) CRTFILE(*NO) FROMRCD(*START) INCREL((*IF EMPCITY * EQ 'HYD') (*AND DEPTNO *EQ 1))   
 
-Copy based on Key
+**Copy based on Key**
 
  CPYF FROMFILE(EMPPF) TOFILE(EMPPFBK) MBROPT(*REPLACE) FROMKEY(1 (X'00000000100F')) TOKEY(1 (X'00000000103F'))    
 

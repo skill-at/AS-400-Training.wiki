@@ -6,20 +6,15 @@ STRRLU and press F4
 
 (Similar like SDA generates backend DDS source Screen,  for reports RLU generates same). You need to give source physical file name and member name(Same as printer file name).
 It is same as we do for other sources.
+![image](https://user-images.githubusercontent.com/112269988/204322604-efb1f368-cbf2-45fd-a874-f2dad88ffa75.png)
 
  
 
 
 This Kind of window will come . Initially it will expanded full screen view ,after pressing enter it will shrink like below.
+![image](https://user-images.githubusercontent.com/112269988/204322713-d3958395-0003-4e91-bd11-e7999c796cfc.png)
 
   
-
-
-
-
-
-
-
 
 
 
@@ -33,15 +28,23 @@ Consider below layout for header.
                       
 Press I + Enter
 
+![image](https://user-images.githubusercontent.com/112269988/204322803-e9ee80de-8d85-4b09-922d-52164da91837.png)
  
 
 Then in blank dotted lines give DR to define record format.
 
  
+![image](https://user-images.githubusercontent.com/112269988/204322850-1968f9c0-76e0-45f2-9a66-0ecb44102e8a.png)
+
+![image](https://user-images.githubusercontent.com/112269988/204322887-c836d3a9-3769-45d9-8e8e-0c277dc1ea17.png)
 
  
 
 For adding fields and heading right VF(View fields and press enter)
+
+![image](https://user-images.githubusercontent.com/112269988/204322956-c04e811b-a068-4e9a-9a72-bc6b9d29028c.png)
+
+![image](https://user-images.githubusercontent.com/112269988/204323008-967885c7-44f6-4912-924b-4e99ec91e44d.png)
 
  
 

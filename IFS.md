@@ -12,4 +12,8 @@ LAN Server/400 (QLANSrv)
 Optical Support (QOPT)
 File Server (QFileSvr.400)
 
-Users and application programs can interact with any of the file systems through a common integrated file system (IFS) interface. This interface is optimized for input/output of stream data, in contrast to the record input/output that is provided through the interfaces
+Users and application programs can interact with any of the file systems through a common integrated file system (IFS) interface. This interface is optimized for input/output of stream data, in contrast to the record input/output that is provided through the interfaces.
+
+# CPYRMIMPF
+
+# CPYTOIMPF

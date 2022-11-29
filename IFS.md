@@ -15,7 +15,7 @@ Users and application programs can interact with any of the file systems through
 
 **Below commands are used for copy between stream file from IFS location and data base file.**
 
-# CPYRMIMPF
+# CPYFRMIMPF
 The Copy From Import File (CPYFRMIMPF) command copies all or part of an import file to the TOFILE. The term import file is used to describe a file created for purposes of copying data between heterogeneous databases.
 
 Example : -

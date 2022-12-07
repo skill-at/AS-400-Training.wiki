@@ -30,6 +30,22 @@ The format of this function is %CHECK(comparator : base string {: Start position
 8.%CHECKR function is used to find the position for non-occurrence of a character in a string from Right.
 The format of this function is %CHECK(comparator: base string {: Start position})
 
-9 %DEC : %DEC converts the value of the first parameter to decimal (packed) format.
+9 %DEC : %DEC converts the value of the first parameter to decimal (packed) format.9.	%DEC : %DEC converts the value of the first parameter to decimal (packed) format.
+
+10.	%DATE is used to convert char/decimal value to date.
+  %date(first parameter , second parameter)
+First parameter will be string/expression which needs to be converted to date.
+Second parameter will  be the date format of input.
+
+11.	 %days . This is used to convert number into a duration which is number of days. This can be later used to add/subtract  days from date field.
+
+12.	 %months . This is used to convert number into a duration which is number of months. This can be later used to add/subtract  months from date field..
+
+13.	%years . This is used to convert number into a duration which is number of years. This can be later used to add/subtract months from date field.
+
+
+14.	%Timestamp : This will covert expression to TIMESTAMP , if nothings is specified this will return current time stamp.
+
+
 
 

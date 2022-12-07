@@ -3,6 +3,8 @@
 This will be used to extract part of string.
 Note : Length parameter is not mandatory if whole string needs to be extracted from start position till end.
 
+![image](https://user-images.githubusercontent.com/112269988/206138025-6897ad5d-d5d6-4b89-acb9-0ba856469e3c.png)
+
 
 
 2.%SCAN : This is used to search character inside a string.

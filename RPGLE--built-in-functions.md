@@ -7,7 +7,9 @@ Note : Length parameter is not mandatory if whole string needs to be extracted f
 
 
 
-2.%SCAN : This is used to search character inside a string.
+2.%SCAN : This is used to search character inside a string. This will return  first position of character.
+
+
 %scan(char to be scanned : string where char needs to be scanned :start position )
 
 3 %CHAR  : To change numeric/date value to a character.
@@ -17,7 +19,7 @@ This also has second parameter, If we are converting date to a character value s
 4.%XLATE : This is used for translation purpose.
 %xlate(from:To:String)
 
-This will translate all character from one value to another value in string.
+This will translate all characters from one value to another value in string.
 It can also be used to translate set of characters within a constant.
 
 
@@ -31,6 +33,9 @@ The format of this function is %CHECK(comparator : base string {: Start position
 
 8.%CHECKR function is used to find the position for non-occurrence of a character in a string from Right.
 The format of this function is %CHECK(comparator: base string {: Start position})
+![image](https://user-images.githubusercontent.com/112269988/206148999-48194009-e107-4918-9753-c751794676ac.png)
+![image](https://user-images.githubusercontent.com/112269988/206149086-50fced77-576d-4556-a51a-e4c49d9f9002.png)
+
 
 9 %DEC : %DEC converts the value of the first parameter to decimal (packed) format.9.	%DEC : %DEC converts the value of the first parameter to decimal (packed) format.
 

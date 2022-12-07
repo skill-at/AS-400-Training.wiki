@@ -36,6 +36,9 @@ The format of this function is %CHECK(comparator: base string {: Start position}
 ![image](https://user-images.githubusercontent.com/112269988/206148999-48194009-e107-4918-9753-c751794676ac.png)
 ![image](https://user-images.githubusercontent.com/112269988/206149086-50fced77-576d-4556-a51a-e4c49d9f9002.png)
 
+# Program to convert lower case to upper case using XLATE. Here 2 constants are defined and values are provided using const keyword.
+![image](https://user-images.githubusercontent.com/112269988/206149548-71263e49-c282-47ca-a196-27458d396b3b.png)
+
 
 9 %DEC : %DEC converts the value of the first parameter to decimal (packed) format.9.	%DEC : %DEC converts the value of the first parameter to decimal (packed) format.
 
